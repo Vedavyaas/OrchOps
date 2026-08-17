@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2da58b51-ef69-4a3d-a2f7-1fb36a6e40f7" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Exception" />
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000000002" />
+      <entry key="S30" value="1.000005918162243" />
+      <entry key="S60" value="1.0032119478811943" />
+      <entry key="M2" value="1.1145703652465646" />
+      <entry key="M5" value="2.4056773774379034" />
+      <entry key="M10" value="4.797437143820034" />
+      <entry key="M15" value="8.23957860280376" />
+      <entry key="M30" value="31.605948646761" />
+      <entry key="H1" value="102.03789867357928" />
+      <entry key="H2" value="234.82726535259843" />
+      <entry key="H4" value="401.7143047476143" />
+      <entry key="D1" value="688.981339857986" />
+      <entry key="W1" value="763.5578992206558" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.604064612683765E-43" />
+      <entry key="MS500" value="3.4090100531575395E-9" />
+      <entry key="S2" value="0.007641120886307338" />
+      <entry key="S5" value="0.14231898186707553" />
+      <entry key="S10" value="0.3772518811975303" />
+      <entry key="S30" value="0.722566008802936" />
+      <entry key="S60" value="0.85195663451676" />
+      <entry key="M2" value="1.0529890161092166" />
+      <entry key="M5" value="2.989093097517227" />
+      <entry key="M10" value="6.3731905932321755" />
+      <entry key="M15" value="9.580916262471384" />
+      <entry key="M30" value="29.117433977430363" />
+      <entry key="H1" value="102.64591175182912" />
+      <entry key="H2" value="267.2189970546343" />
+      <entry key="H4" value="485.8056358803799" />
+      <entry key="D1" value="860.8980805216337" />
+      <entry key="W1" value="956.7893716055931" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1991885903343182E-27" />
+      <entry key="MS500" value="4.129302407414352E-6" />
+      <entry key="S2" value="0.05061742637113235" />
+      <entry key="S5" value="0.4146088519268316" />
+      <entry key="S10" value="0.8917821925897486" />
+      <entry key="S30" value="1.5205815439985026" />
+      <entry key="S60" value="1.7475161909279595" />
+      <entry key="M2" value="2.105899223794153" />
+      <entry key="M5" value="5.348543886701106" />
+      <entry key="M10" value="11.132774423821838" />
+      <entry key="M15" value="17.788199510738416" />
+      <entry key="M30" value="60.69327960132592" />
+      <entry key="H1" value="204.64672435221982" />
+      <entry key="H2" value="502.004315995905" />
+      <entry key="H4" value="887.4836681281448" />
+      <entry key="D1" value="1549.8690191416235" />
+      <entry key="W1" value="1720.3456259153722" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Hcuyb8sjN1WaUeb4KtyifNmMe2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.AgentServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ApiGatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.DiscoveryServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.OrchOpsCoreServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="AgentServiceApplication" value="STOPPED" />
+              <entry key="ApiGatewayApplication" value="STOPPED" />
+              <entry key="DiscoveryServiceApplication" value="STOPPED" />
+              <entry key="OrchOpsCoreServiceApplication" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ApiGatewayApplication">
+    <configuration name="AgentServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="AgentService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.pheonix.agentservice.AgentServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="APIGateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.pheonix.apigateway.ApiGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiscoveryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="DiscoveryService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.pheonix.discoveryservice.DiscoveryServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrchOpsCoreServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="OrchOpsCoreService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.pheonix.orchopscoreservice.OrchOpsCoreServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2da58b51-ef69-4a3d-a2f7-1fb36a6e40f7" name="Changes" comment="" />
+      <created>1783943513996</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783943513996</updated>
+      <workItem from="1783943515036" duration="1276000" />
+      <workItem from="1786179934803" duration="17290000" />
+      <workItem from="1786258566648" duration="5482000" />
+      <workItem from="1786335285788" duration="17000" />
+      <workItem from="1786335347679" duration="2855000" />
+      <workItem from="1786340208942" duration="1415000" />
+      <workItem from="1786368884390" duration="1000" />
+      <workItem from="1786442176675" duration="550000" />
+      <workItem from="1786503881642" duration="5000" />
+      <workItem from="1786813061139" duration="97000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
